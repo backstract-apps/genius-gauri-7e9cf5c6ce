@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: genius-gauri-7e9cf5c6ce-srv
+spec:
+  selector:
+    app: genius-gauri-7e9cf5c6ce
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
